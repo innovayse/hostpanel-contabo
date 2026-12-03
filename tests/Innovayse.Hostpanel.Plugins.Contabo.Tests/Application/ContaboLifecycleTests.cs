@@ -3,6 +3,7 @@ using Hostpanel.Sdk.Plugins.Enums;
 using Hostpanel.Sdk.Plugins.Provisioning;
 using Hostpanel.Sdk.Plugins.VirtualServers;
 using Innovayse.Hostpanel.Plugins.Contabo.Domain;
+using Innovayse.Hostpanel.Plugins.Contabo.Domain.Enums;
 using Innovayse.Hostpanel.Plugins.Contabo.Domain.Exceptions;
 using Innovayse.Hostpanel.Plugins.Contabo.Tests.Support;
 
