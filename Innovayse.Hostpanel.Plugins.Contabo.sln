@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Innovayse.Hostpanel.Plugins.Contabo", "src\Innovayse.Hostpanel.Plugins.Contabo\Innovayse.Hostpanel.Plugins.Contabo.csproj", "{4C1A7E52-9B3D-4E6F-A0C2-6B8D2E91F7A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Innovayse.Hostpanel.Plugins.Contabo.Tests", "tests\Innovayse.Hostpanel.Plugins.Contabo.Tests\Innovayse.Hostpanel.Plugins.Contabo.Tests.csproj", "{4C1A7E52-9B3D-4E6F-A0C2-6B8D2E91F7A2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C1A7E52-9B3D-4E6F-A0C2-6B8D2E91F7A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C1A7E52-9B3D-4E6F-A0C2-6B8D2E91F7A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C1A7E52-9B3D-4E6F-A0C2-6B8D2E91F7A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C1A7E52-9B3D-4E6F-A0C2-6B8D2E91F7A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4C1A7E52-9B3D-4E6F-A0C2-6B8D2E91F7A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C1A7E52-9B3D-4E6F-A0C2-6B8D2E91F7A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C1A7E52-9B3D-4E6F-A0C2-6B8D2E91F7A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C1A7E52-9B3D-4E6F-A0C2-6B8D2E91F7A2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

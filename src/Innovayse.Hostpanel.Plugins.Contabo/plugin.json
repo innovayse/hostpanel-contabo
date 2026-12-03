@@ -1,0 +1,51 @@
+{
+  "manifestVersion": 2,
+  "id": "contabo",
+  "name": "Contabo",
+  "version": "1.0.0",
+  "author": "Innovayse",
+  "description": "Virtual servers on Contabo: create, start, stop, restart, suspend, unsuspend, cancel the contract on terminate, reinstall, root password reset, usage, product, image and region lists, and instance listing.",
+  "type": "Provisioning",
+  "category": "Hosting / Provisioning",
+  "color": "#00a9e0",
+  "tags": ["hosting", "provisioning", "virtual-server", "vps", "contabo"],
+  "icon": "assets/icon.png",
+  "entryPoint": "Innovayse.Hostpanel.Plugins.Contabo.Application.ContaboProvisioningProvider",
+  "sdkVersion": "1.0",
+  "license": "Proprietary",
+  "sdkPackageVersion": "3.19.0",
+  "minHostVersion": "0.12.0",
+  "permissions": [],
+  "documentationUrl": "https://github.com/innovayse/hostpanel-contabo#readme",
+  "supportUrl": "https://github.com/innovayse/hostpanel-contabo/issues",
+  "showInIntegrations": true,
+  "integrationsCategory": "Provisioning",
+  "serverAccountIdLabel": "OAuth2 client id",
+  "capabilities": [
+    "virtualServer",
+    "virtualServerList",
+    "virtualServerLocations",
+    "virtualServerScheduledTerminate"
+  ],
+  "serverModules": [
+    "contabo"
+  ],
+  "settings": [
+    {
+      "key": "region",
+      "label": "Region",
+      "type": "text",
+      "required": true,
+      "description": "The Contabo region new servers are created in when the product chooses no location: EU, US-central, US-east, US-west, SIN, UK, AUS, JPN or IND.",
+      "placeholder": "EU"
+    },
+    {
+      "key": "period",
+      "label": "Contract period",
+      "type": "text",
+      "required": true,
+      "description": "The initial contract term of a new server in months: 1, 12 or 24. Contabo bills the whole term; a cancellation takes effect at its end.",
+      "placeholder": "1"
+    }
+  ]
+}
