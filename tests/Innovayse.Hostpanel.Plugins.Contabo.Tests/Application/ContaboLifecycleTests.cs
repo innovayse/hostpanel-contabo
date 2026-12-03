@@ -168,7 +168,7 @@ public sealed class ContaboLifecycleTests
         var harness = new ProviderHarness();
         var instance = harness.Cloud.Add();
         harness.Cloud.Override = request => request.Path.EndsWith("/cancel", StringComparison.Ordinal)
-            ? FakeContabo.Json(HttpStatusCode.Created, $$"""{"data":[{"tenantId":"DE","customerId":"54321","instanceId":{{instance.Id}}}],"_links":{"self":"/v1/compute/instances/{{instance.Id}}/cancel"}}""")
+            ? FakeContabo.Json(HttpStatusCode.Created, $$$"""{"data":[{"tenantId":"DE","customerId":"54321","instanceId":{{{instance.Id}}} }],"_links":{"self":"/v1/compute/instances/{{{instance.Id}}}/cancel"}}""")
             : null;
         var context = new PanelTerminateContext(ProviderHarness.Server(), ProviderHarness.On(instance).Service, "cancelled");
 
