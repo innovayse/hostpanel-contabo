@@ -132,7 +132,14 @@ Read `rules/` before changing anything. Releases are described in `rules/plugin.
 
 ## Brand assets
 
-The Contabo name and logo belong to their owner and are used here only to identify the integration. The icon
-(`src/Innovayse.Hostpanel.Plugins.Contabo/assets/icon.png`), the cover and the screenshots (`screenshots/*.webp`, from the
-SVG sources in `design/`) still have to be added from the vendor's official brand assets before the first release; CI and
-the listing tests require them.
+The Contabo name and logo belong to their owner and are used here only to identify the integration. The logo and the
+square app icon are the files the vendor serves from its own website https://contabo.com/, taken unaltered:
+
+- https://cdn.contabo.com/contabo-logo-2.svg (the logo, shown unaltered in the pictures)
+- https://cdn.contabo.com/android-chrome-512x512.png (the square app icon, kept unaltered as `assets/icon.png`)
+
+- `src/Innovayse.Hostpanel.Plugins.Contabo/assets/icon.png` is the official square app icon.
+- The cover and the screenshots in `screenshots/` are mock-ups of this plugin's own Hostpanel screens, drawn in the
+  editable SVG sources in `design/` and rendered to 1600 by 1000 WebP. They show the official logo in the header and are
+  not copies of the vendor's site.
+
